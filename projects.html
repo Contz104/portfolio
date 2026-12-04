@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Software and game development projects by Dzul Wan Adha bin Mat Nasir — Barber Booking System and ECLIPSE Dark Fantasy Text RPG.">
+  <title>Projects — Dzul Wan Adha</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <canvas id="arcane-particles" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Dzul Wan Adha — Home">
+        <span class="brand__crest" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Dzul Wan Adha</span>
+          <span class="brand__role">Software Development · UTeM</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="nav-toggle__bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link" aria-current="page">Projects</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="projects-heading">
+      <div class="container">
+        <span class="arcane-kicker">The Creations</span>
+        <h1 class="page-hero__title" id="projects-heading">Projects</h1>
+        <p class="page-hero__lead">
+          Selected academic and personal projects reflecting my journey in software and game development.
+        </p>
+        <div class="arcane-divider" aria-hidden="true">
+          <span class="arcane-divider__glyph"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--compact" aria-label="Project Showcase">
+      <div class="container projects-stack">
+        <!-- PROJECT 01: Barber Booking System -->
+        <article class="arcane-card project-card" id="barber-booking-system">
+          <div class="project-card__media">
+            <img
+              src="assets/images/barber-landing.jpg"
+              alt="Azmir Barbershop landing page for Smart Barber Booking System"
+              width="1024"
+              height="490"
+            >
+          </div>
+
+          <div class="project-card__body">
+            <span class="project-card__category">Project 01 · Diploma Final Year Project</span>
+            <h2 class="project-card__title">Barber Booking System</h2>
+            <p>
+              A web-based Smart Barber Booking system developed for Azmir Barbershop as my Diploma Final Year Project at Politeknik Muadzam Shah. It streamlines online and walk-in appointments via WhatsApp integration, barber profile management, and customer service ratings.
+            </p>
+
+            <div class="project-meta">
+              <div>
+                <span class="project-meta__label">Role</span>
+                <span class="project-meta__value">Back-End Developer</span>
+              </div>
+              <div>
+                <span class="project-meta__label">Technology</span>
+                <span class="project-meta__value">PHP, MySQL, Bootstrap, JS</span>
+              </div>
+              <div>
+                <span class="project-meta__label">Recognition</span>
+                <span class="project-meta__value text-gold">Gold Award (DICE 2024)</span>
+              </div>
+            </div>
+
+            <div class="project-card__actions">
+              <span class="badge badge--gold">
+                <span class="badge__dot" aria-hidden="true"></span>
+                DICE 2024 Gold Award
+              </span>
+              <span class="badge badge--violet">INIIC Silver Award</span>
+              <span class="badge">MyIPO Registered</span>
+            </div>
+          </div>
+
+          <!-- Project Screenshots & Exhibition Highlights -->
+          <div class="project-screenshots">
+            <h3 class="project-screenshots__title">System &amp; Exhibition Highlights (FYP) — Click to Preview</h3>
+            <div class="screenshot-strip">
+              <div class="screenshot-card gallery-item">
+                <button
+                  type="button"
+                  class="gallery-trigger"
+                  data-lightbox-src="assets/images/barber-admin.jpg"
+                  data-lightbox-title="Smart Barber Booking — Edit Barber Profile"
+                  data-lightbox-category="Barber Booking FYP"
+                  data-lightbox-desc="Admin management modal for updating barber names and profile photos for Azmir Barbershop staff."
+                >
+                  <img src="assets/images/barber-admin.jpg" alt="Smart Barber Booking admin interface showing Edit Barber Profile modal" class="screenshot-card__img screenshot-card__img--landscape" loading="lazy">
+                  <span class="screenshot-card__label">Edit Barber Profile</span>
+                </button>
+              </div>
+
+              <div class="screenshot-card gallery-item">
+                <button
+                  type="button"
+                  class="gallery-trigger"
+                  data-lightbox-src="assets/images/barber-poster.jpg"
+                  data-lightbox-title="Smart Barber Booking — FYP Exhibition Poster"
+                  data-lightbox-category="Barber Booking FYP"
+                  data-lightbox-desc="Official Politeknik Muadzam Shah FYP poster (DFT 50114) presenting system objectives, architecture, MyIPO registration (LY2024C07058), and INIIC Silver Award."
+                >
+                  <img src="assets/images/barber-poster.jpg" alt="Smart Barber Booking official FYP poster for Politeknik Muadzam Shah" class="screenshot-card__img screenshot-card__img--landscape" loading="lazy">
+                  <span class="screenshot-card__label">FYP Poster</span>
+                </button>
+              </div>
+
+              <div class="screenshot-card gallery-item">
+                <button
+                  type="button"
+                  class="gallery-trigger"
+                  data-lightbox-src="assets/images/barber-certificate.jpg"
+                  data-lightbox-title="DICE 2024 — Gold Award Certificate"
+                  data-lightbox-category="Barber Booking FYP"
+                  data-lightbox-desc="Gold Award (Pingat Emas) certificate achieved for Smart Barber Booking at the Digital Innovation &amp; Creativity Exhibition 2024 (DICE 2024), Politeknik Muadzam Shah."
+                >
+                  <img src="assets/images/barber-certificate.jpg" alt="Gold Award certificate for Smart Barber Booking at DICE 2024" class="screenshot-card__img screenshot-card__img--landscape" loading="lazy">
+                  <span class="screenshot-card__label">DICE 2024 Gold Award</span>
+                </button>
+              </div>
+
+              <div class="screenshot-card gallery-item">
+                <button
+                  type="button"
+                  class="gallery-trigger"
+                  data-lightbox-src="assets/images/barber-booth.jpg"
+                  data-lightbox-title="DICE 2024 — Exhibition Booth Showcase"
+                  data-lightbox-category="Barber Booking FYP"
+                  data-lightbox-desc="Team showcase at Booth DDT02 during DICE 2024 with live demo stations, barber-themed display, project poster, and award certificates."
+                >
+                  <img src="assets/images/barber-booth.jpg" alt="Smart Barber Booking team at DICE 2024 exhibition booth DDT02" class="screenshot-card__img screenshot-card__img--landscape" loading="lazy">
+                  <span class="screenshot-card__label">Exhibition Booth</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 02: ECLIPSE — Dark Fantasy Text RPG -->
+        <article class="arcane-card arcane-card--featured project-card" id="eclipse-rpg">
+          <div class="project-card__media project-card__media--contain">
+            <img
+              src="assets/images/eclipse-logo.jpg"
+              alt="Official logo for ECLIPSE — Dark Fantasy Text RPG"
+              width="800"
+              height="480"
+            >
+          </div>
+
+          <div class="project-card__body">
+            <span class="project-card__category">Project 02 · Personal Game Development Project</span>
+            <h2 class="project-card__title">ECLIPSE — Dark Fantasy Text RPG</h2>
+            <p>
+              ECLIPSE is a dark fantasy text-based RPG developed using Godot Engine. The project explores character progression, fantasy elements and RPG systems.
+            </p>
+
+            <div class="project-meta">
+              <div>
+                <span class="project-meta__label">Technology</span>
+                <span class="project-meta__value">Godot Engine</span>
+              </div>
+              <div>
+                <span class="project-meta__label">Target Platform</span>
+                <span class="project-meta__value">Android</span>
+              </div>
+              <div>
+                <span class="project-meta__label">Status</span>
+                <span class="project-meta__value text-gold">Completed (v1.0)</span>
+              </div>
+            </div>
+
+            <div class="project-card__actions">
+              <span class="badge badge--gold">
+                <span class="badge__dot" aria-hidden="true"></span>
+                Completed · v1.0
+              </span>
+              <a
+                href="https://contz1004.itch.io/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary"
+                aria-label="Visit itch.io profile (opens in new tab)"
+              >
+                Visit itch.io Profile ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Gameplay Screenshots -->
+          <div class="project-screenshots">
+            <h3 class="project-screenshots__title">Gameplay Screenshots (v1.0) — Click to Preview</h3>
+            <div class="screenshot-strip">
+              <div class="screenshot-card gallery-item">
+                <button
+                  type="button"
+                  class="gallery-trigger"
+                  data-lightbox-src="assets/images/eclipse-menu.jpg"
+                  data-lightbox-title="ECLIPSE — Main Menu"
+                  data-lightbox-category="ECLIPSE v1.0"
+                  data-lightbox-desc="Title screen and save-slot continuation menu for ECLIPSE on Android."
+                >
+                  <img src="assets/images/eclipse-menu.jpg" alt="ECLIPSE main menu screen" class="screenshot-card__img" loading="lazy">
+                  <span class="screenshot-card__label">Main Menu</span>
+                </button>
+              </div>
+
+              <div class="screenshot-card gallery-item">
+                <button
+                  type="button"
+                  class="gallery-trigger"
+                  data-lightbox-src="assets/images/eclipse-hearth.jpg"
+                  data-lightbox-title="ECLIPSE — Ashen Hamlet &amp; The Ruined Hearth"
+                  data-lightbox-category="ECLIPSE v1.0"
+                  data-lightbox-desc="Safe haven hub featuring resting, world calendar progression, and town navigation."
+                >
+                  <img src="assets/images/eclipse-hearth.jpg" alt="ECLIPSE Ashen Hamlet hearth hub screen" class="screenshot-card__img" loading="lazy">
+                  <span class="screenshot-card__label">Ashen Hamlet Hub</span>
+                </button>
+              </div>
+
+              <div class="screenshot-card gallery-item">
+                <button
+                  type="button"
+                  class="gallery-trigger"
+                  data-lightbox-src="assets/images/eclipse-hero.jpg"
+                  data-lightbox-title="ECLIPSE — Hero Profile &amp; Attributes"
+                  data-lightbox-category="ECLIPSE v1.0"
+                  data-lightbox-desc="Character progression screen displaying class mastery, bloodline, exploration depth, and core attributes."
+                >
+                  <img src="assets/images/eclipse-hero.jpg" alt="ECLIPSE hero profile and stats screen" class="screenshot-card__img" loading="lazy">
+                  <span class="screenshot-card__label">Hero &amp; Attributes</span>
+                </button>
+              </div>
+
+              <div class="screenshot-card gallery-item">
+                <button
+                  type="button"
+                  class="gallery-trigger"
+                  data-lightbox-src="assets/images/eclipse-explore.jpg"
+                  data-lightbox-title="ECLIPSE — Realm Exploration &amp; Combat Log"
+                  data-lightbox-category="ECLIPSE v1.0"
+                  data-lightbox-desc="Whispering Weald exploration log showing floor progress, hidden vaults, combat victory reports, and loot drops."
+                >
+                  <img src="assets/images/eclipse-explore.jpg" alt="ECLIPSE exploration and combat log screen" class="screenshot-card__img" loading="lazy">
+                  <span class="screenshot-card__label">Exploration Log</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox__dialog">
+      <div class="lightbox__header">
+        <div>
+          <span class="badge badge--gold" id="lightbox-category">ECLIPSE v1.0</span>
+          <h2 id="lightbox-title" style="font-size: 1.2rem; margin: 0.45rem 0 0;">Preview</h2>
+        </div>
+        <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close image preview">×</button>
+      </div>
+      <div class="lightbox__media">
+        <img id="lightbox-img" src="assets/images/eclipse-menu.jpg" alt="">
+      </div>
+      <div class="lightbox__footer">
+        <p id="lightbox-desc" style="margin: 0; font-size: 0.9rem; color: var(--old-parchment);"></p>
+        <div class="lightbox__nav">
+          <button type="button" class="btn btn--ghost" id="lightbox-prev" aria-label="Previous image">← Previous</button>
+          <button type="button" class="btn btn--ghost" id="lightbox-next" aria-label="Next image">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-heading">Dzul Wan Adha bin Mat Nasir</p>
+          <p style="font-size: 0.9rem; margin-bottom: 0.5rem;">
+            Computer Science Student
+          </p>
+          <p style="font-size: 0.85rem; color: var(--old-parchment); margin-bottom: 0;">
+            Universiti Teknikal Malaysia Melaka (UTeM) · BITS
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">Connect</p>
+          <div class="footer-socials">
+            <a href="mailto:dzulwanadhaaa@gmail.com" class="social-pill" aria-label="Send email to Dzul Wan Adha">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              Email
+            </a>
+            <a href="https://github.com/Contz104" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub profile (opens in new tab)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/dzul-adha-b86700331/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn profile (opens in new tab)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4.1 0 4.8 2.7 4.8 6.2V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4V9z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://contz1004.itch.io/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="itch.io profile (opens in new tab)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M7 12h4M9 10v4M15.5 11h.01M17.5 13h.01"/></svg>
+              itch.io
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="current-year">2026</span> Dzul Wan Adha bin Mat Nasir. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

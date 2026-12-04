@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">Barber Booking System Placeholder</title>
+  <desc id="desc">Visual placeholder for the Barber Booking System Diploma Final Year Project.</desc>
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17151D"/>
+      <stop offset="55%" stop-color="#21152F"/>
+      <stop offset="100%" stop-color="#08080D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg1)"/>
+  <!-- Subtle grid -->
+  <g stroke="#6D4AA5" stroke-opacity="0.14" stroke-width="1">
+    <line x1="0" y1="120" x2="800" y2="120"/>
+    <line x1="0" y1="240" x2="800" y2="240"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="200" y1="0" x2="200" y2="480"/>
+    <line x1="400" y1="0" x2="400" y2="480"/>
+    <line x1="600" y1="0" x2="600" y2="480"/>
+  </g>
+  <!-- Outer decorative border -->
+  <rect x="24" y="24" width="752" height="432" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.45"/>
+  <rect x="34" y="34" width="732" height="412" fill="none" stroke="#D4AF37" stroke-width="0.6" stroke-opacity="0.22"/>
+  <!-- Stylized calendar / booking emblem -->
+  <g transform="translate(400, 195)">
+    <circle cx="0" cy="0" r="88" fill="#08080D" fill-opacity="0.55" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.55"/>
+    <circle cx="0" cy="0" r="74" fill="none" stroke="#6D4AA5" stroke-width="1" stroke-dasharray="4 4"/>
+    <!-- Minimalist calendar icon -->
+    <rect x="-36" y="-28" width="72" height="60" rx="6" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <line x1="-36" y1="-10" x2="36" y2="-10" stroke="#D4AF37" stroke-width="2"/>
+    <line x1="-18" y1="-36" x2="-18" y2="-20" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+    <line x1="18" y1="-36" x2="18" y2="-20" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-16" cy="6" r="3" fill="#C9BCA0"/>
+    <circle cx="0" cy="6" r="3" fill="#D4AF37"/>
+    <circle cx="16" cy="6" r="3" fill="#C9BCA0"/>
+    <circle cx="-16" cy="20" r="3" fill="#C9BCA0"/>
+    <circle cx="0" cy="20" r="3" fill="#C9BCA0"/>
+    <circle cx="16" cy="20" r="3" fill="#6D4AA5"/>
+  </g>
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#F5F5F5" letter-spacing="2">BARBER BOOKING SYSTEM</text>
+  <text x="400" y="360" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#D4AF37" letter-spacing="2.5">DIPLOMA FINAL YEAR PROJECT · PLACEHOLDER</text>
+  <text x="400" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#C9BCA0">Replace with project screenshot when ready</text>
+</svg>

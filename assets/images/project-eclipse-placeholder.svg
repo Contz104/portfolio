@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">ECLIPSE Dark Fantasy Text RPG Placeholder</title>
+  <desc id="desc">Visual placeholder for ECLIPSE, a dark fantasy text-based RPG developed in Godot Engine.</desc>
+  <defs>
+    <radialGradient id="eclipseGlow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#6D4AA5" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#21152F"/>
+      <stop offset="100%" stop-color="#08080D"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#eclipseGlow)"/>
+  <rect x="24" y="24" width="752" height="432" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.45"/>
+  <rect x="34" y="34" width="732" height="412" fill="none" stroke="#D4AF37" stroke-width="0.6" stroke-opacity="0.22"/>
+  <!-- Arcane eclipse emblem -->
+  <g transform="translate(400, 190)">
+    <circle cx="0" cy="0" r="96" fill="none" stroke="#D4AF37" stroke-width="0.9" stroke-opacity="0.35" stroke-dasharray="3 5"/>
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#6D4AA5" stroke-width="1.2" stroke-opacity="0.5"/>
+    <!-- Corona ring -->
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#D4AF37" stroke-width="3" stroke-opacity="0.9"/>
+    <circle cx="0" cy="0" r="48" fill="#08080D"/>
+    <!-- Crescent highlight -->
+    <path d="M 38 -32 A 50 50 0 1 1 -38 32 A 44 44 0 1 0 38 -32 Z" fill="#D4AF37" fill-opacity="0.85"/>
+    <!-- Cardinal diamond points -->
+    <polygon points="0,-106 4,-96 0,-86 -4,-96" fill="#D4AF37" fill-opacity="0.75"/>
+    <polygon points="0,106 4,96 0,86 -4,96" fill="#D4AF37" fill-opacity="0.75"/>
+    <polygon points="-106,0 -96,4 -86,0 -96,-4" fill="#D4AF37" fill-opacity="0.75"/>
+    <polygon points="106,0 96,4 86,0 96,-4" fill="#D4AF37" fill-opacity="0.75"/>
+  </g>
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#F5F5F5" letter-spacing="6">ECLIPSE</text>
+  <text x="400" y="360" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#D4AF37" letter-spacing="2.5">DARK FANTASY TEXT RPG · V1.0</text>
+  <text x="400" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#C9BCA0">Godot Engine · Android · Placeholder Preview</text>
+</svg>
