@@ -567,9 +567,9 @@
         category: "Android Game Development",
         status: "In Development",
         statusClass: "badge badge--violet",
-        image: "assets/images/project-lifepull-placeholder.svg",
-        imageAlt: "Mystical purple and gold artwork placeholder for LifePull Android game",
-        containImage: false,
+        image: "assets/images/lifepull-icon.png",
+        imageAlt: "Official game icon for LifePull Android game",
+        containImage: true,
         description:
           "LifePull is a mobile gacha and collection game developed using Godot Engine. Players can explore a collection of unique items through summoning mechanics, progression systems and additional gameplay activities.",
         meta: [
