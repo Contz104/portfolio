@@ -596,8 +596,8 @@
         category: "Web Game Development",
         status: "Development Milestone Completed · v1.0.0",
         statusClass: "badge badge--emerald",
-        image: "assets/images/project-main-askar-placeholder.svg",
-        imageAlt: "Emerald and pixel-art arcade artwork placeholder for MAIN ASKAR ONLINE",
+        image: "assets/images/main-askar-battle.jpg",
+        imageAlt: "MAIN ASKAR ONLINE 1v1 pixel-art multiplayer battle arena",
         containImage: false,
         description:
           "MAIN ASKAR ONLINE is an online multiplayer game inspired by traditional Malaysian childhood hand-sign games. It brings a familiar childhood experience into a digital environment through competitive online gameplay.",
@@ -625,8 +625,8 @@
         category: "Visual Novel / Game Development",
         status: "In Development",
         statusClass: "badge badge--sunset",
-        image: "assets/images/project-last-semester-placeholder.svg",
-        imageAlt: "Warm Malaysian campus sunset artwork placeholder for The Last Semester visual novel",
+        image: "assets/images/last-semester-title.jpg",
+        imageAlt: "The Last Semester title screen showing Universiti Seri Angkasa Melaka at sunset",
         containImage: false,
         description:
           "The Last Semester is a visual novel set in a fictional Malaysian university. It combines romantic comedy, university slice-of-life storytelling, drama and tragedy through four independent heroine routes. Player choices influence relationships, story progression and possible endings.",
