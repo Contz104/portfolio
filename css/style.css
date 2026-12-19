@@ -605,6 +605,18 @@ main {
   color: #D9C8F5;
 }
 
+.badge--emerald {
+  border-color: rgba(52, 211, 153, 0.42);
+  background-color: rgba(16, 185, 129, 0.14);
+  color: #86EFAC;
+}
+
+.badge--sunset {
+  border-color: rgba(244, 114, 182, 0.42);
+  background-color: rgba(219, 39, 119, 0.16);
+  color: #FBCFE8;
+}
+
 .badge__dot {
   width: 6px;
   height: 6px;
@@ -1215,6 +1227,280 @@ main {
   align-items: center;
   gap: 0.85rem;
   margin-top: 1.25rem;
+}
+
+.project-card.is-hidden {
+  display: none;
+}
+
+.project-controls {
+  margin-bottom: 2.2rem;
+}
+
+.project-card__eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 0.65rem;
+}
+
+.project-card__eyebrow .project-card__category {
+  margin-bottom: 0;
+}
+
+.project-card__category--emerald {
+  color: #6EE7B7;
+}
+
+.project-card__category--sunset {
+  color: #FDBA74;
+}
+
+/* Distinct Per-Project Visual Accents (preserving gold ornamental corners) */
+.project-card--mystic {
+  background: linear-gradient(160deg, rgba(35, 19, 58, 0.94), rgba(16, 12, 26, 0.98));
+}
+
+.project-card--emerald {
+  background: linear-gradient(160deg, rgba(14, 34, 31, 0.94), rgba(13, 18, 22, 0.98));
+}
+
+.project-card--emerald .project-card__media {
+  border-color: rgba(52, 211, 153, 0.35);
+}
+
+.project-card--sunset {
+  background: linear-gradient(160deg, rgba(42, 22, 39, 0.94), rgba(19, 15, 29, 0.98));
+}
+
+.project-card--sunset .project-card__media {
+  border-color: rgba(244, 114, 182, 0.35);
+}
+
+/* Technology Tags */
+.tech-tags {
+  list-style: none;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tech-tag {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  padding: 0.28rem 0.68rem;
+  border-radius: 6px;
+  background-color: rgba(8, 8, 13, 0.65);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  color: var(--old-parchment);
+}
+
+.tech-tag--mystic {
+  border-color: rgba(167, 139, 250, 0.42);
+  color: #DDD6FE;
+}
+
+.tech-tag--emerald {
+  border-color: rgba(52, 211, 153, 0.38);
+  color: #A7F3D0;
+}
+
+.tech-tag--sunset {
+  border-color: rgba(249, 168, 212, 0.38);
+  color: #FDE68A;
+}
+
+/* Historical Progress Snapshot (static record, not live meter) */
+.progress-snapshot {
+  margin-block: 0.85rem 0.25rem;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(253, 186, 116, 0.34);
+  border-left: 3px solid #FDBA74;
+  background-color: rgba(18, 14, 28, 0.75);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.progress-snapshot__label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #FDBA74;
+  font-weight: 600;
+}
+
+.progress-snapshot__value {
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+
+/* Upcoming Screenshot Placeholder Strip */
+.placeholder-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.placeholder-tile {
+  padding: 1.05rem 1.1rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed rgba(212, 175, 55, 0.35);
+  background-color: rgba(8, 8, 13, 0.56);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.placeholder-tile--mystic {
+  border-color: rgba(183, 132, 255, 0.42);
+  background: linear-gradient(155deg, rgba(42, 20, 71, 0.42), rgba(11, 7, 20, 0.72));
+}
+
+.placeholder-tile--emerald {
+  border-color: rgba(52, 211, 153, 0.4);
+  background: linear-gradient(155deg, rgba(16, 62, 52, 0.38), rgba(10, 20, 24, 0.72));
+}
+
+.placeholder-tile--sunset {
+  border-color: rgba(244, 114, 182, 0.4);
+  background: linear-gradient(155deg, rgba(74, 34, 66, 0.4), rgba(16, 14, 28, 0.74));
+}
+
+.placeholder-tile__badge {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--old-parchment);
+  opacity: 0.85;
+}
+
+.placeholder-tile__title {
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  color: var(--text-main);
+}
+
+.placeholder-tile__desc {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Accessible Project Detail Modal */
+.project-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background-color: rgba(5, 5, 9, 0.9);
+  backdrop-filter: blur(8px);
+}
+
+.project-modal.is-open {
+  display: flex;
+}
+
+.project-modal__dialog {
+  position: relative;
+  width: min(100%, 780px);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: linear-gradient(165deg, rgba(24, 21, 32, 0.98), rgba(12, 10, 18, 0.99));
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-md);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  box-shadow: 0 26px 80px rgba(0, 0, 0, 0.78), 0 0 36px rgba(212, 175, 55, 0.12);
+}
+
+.project-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.project-modal__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.project-modal__title {
+  font-size: clamp(1.3rem, 2.6vw, 1.75rem);
+  margin: 0;
+}
+
+.project-modal__body {
+  padding-block: 1.25rem;
+}
+
+.project-modal__artwork {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background-color: #090612;
+  margin-bottom: 1.25rem;
+}
+
+.project-modal__artwork img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  margin-inline: auto;
+}
+
+.project-modal__artwork--contain img {
+  object-fit: contain;
+  padding: 0.6rem;
+}
+
+.project-modal__desc {
+  font-size: 0.98rem;
+  color: var(--text-main);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.project-modal__section {
+  margin-top: 1.25rem;
+}
+
+.project-modal__subheading {
+  font-family: var(--font-serif);
+  font-size: 0.88rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ancient-gold);
+  margin-bottom: 0.75rem;
+}
+
+.project-modal__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 760px) {
+  .placeholder-strip {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* 12. GALLERY PAGE & LIGHTBOX
