@@ -565,7 +565,7 @@
       "lifepull": {
         title: "LifePull",
         category: "Android Game Development",
-        status: "In Development",
+        status: "Completed",
         statusClass: "badge badge--violet",
         image: "assets/images/lifepull-icon.png",
         imageAlt: "Official game icon for LifePull Android game",
@@ -576,7 +576,7 @@
           { label: "Engine", value: "Godot Engine 4.6" },
           { label: "Language", value: "GDScript" },
           { label: "Platform", value: "Android" },
-          { label: "Status", value: "In Development" }
+          { label: "Status", value: "Completed" }
         ],
         tags: ["Godot Engine 4.6", "GDScript", "Android"],
         features: [
@@ -594,7 +594,7 @@
       "main-askar-online": {
         title: "MAIN ASKAR ONLINE",
         category: "Web Game Development",
-        status: "Development Milestone Completed · v1.0.0",
+        status: "Completed & Online · v1.0.0",
         statusClass: "badge badge--emerald",
         image: "assets/images/main-askar-battle.jpg",
         imageAlt: "MAIN ASKAR ONLINE 1v1 pixel-art multiplayer battle arena",
@@ -605,7 +605,7 @@
           { label: "Developer", value: "Solo Developer — Starless Studio" },
           { label: "Version", value: "1.0.0" },
           { label: "Platform", value: "Web Browser, Android, Desktop" },
-          { label: "Status", value: "Development milestone completed" }
+          { label: "Status", value: "Completed & Online" }
         ],
         tags: ["HTML5", "CSS3", "JavaScript", "HTML5 Canvas", "Firebase Realtime Database"],
         features: [
@@ -623,22 +623,18 @@
       "the-last-semester": {
         title: "The Last Semester",
         category: "Visual Novel / Game Development",
-        status: "In Development",
+        status: "Completed",
         statusClass: "badge badge--sunset",
         image: "assets/images/last-semester-title.jpg",
         imageAlt: "The Last Semester title screen showing Universiti Seri Angkasa Melaka at sunset",
         containImage: false,
         description:
           "The Last Semester is a visual novel set in a fictional Malaysian university. It combines romantic comedy, university slice-of-life storytelling, drama and tragedy through four independent heroine routes. Player choices influence relationships, story progression and possible endings.",
-        snapshot: {
-          label: "Historical Development Snapshot (as of 17 December 2026)",
-          value: "14 of 18 planned development phases completed (historical record, not a live tracker)."
-        },
         meta: [
           { label: "Developer", value: "Solo Developer" },
           { label: "Engine", value: "Godot Engine 4 · GDScript" },
           { label: "Platform", value: "Windows PC, Android" },
-          { label: "Status", value: "In Development" }
+          { label: "Status", value: "Completed" }
         ],
         tags: ["Godot Engine 4", "GDScript", "Windows PC", "Android"],
         features: [
